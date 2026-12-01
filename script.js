@@ -208,6 +208,23 @@ form.addEventListener("submit", (event) => {
     outlook = "You don't need to decide everything today. Keep noticing whether care, respect, and effort go both ways, and let your next steps come from honest conversations.";
     note = `Dear ${partnerName}, I value the moments we share. Let's be honest with each other and take our next steps with care. 💌`;
   }
+  onst relationshipScores = {
+    respect: { grow: 96, unsure: 74, space: 58 },
+    unsure: { grow: 68, unsure: 54, space: 39 },
+    disrespect: { grow: 32, unsure: 20, space: 12 }
+  };
+
+  lovePercent = relationshipScores[treatment][plan];
+
+  if (lovePercent >= 85) {
+    scoreCopy = "Nama Ajaa'iba Baay'ee wal Jaalattuum.";
+  } else if (lovePercent >= 65) {
+    scoreCopy = "There is real potential if you keep communicating and growing together.";
+  } else if (lovePercent >= 40) {
+    scoreCopy = "This relationship needs honest talks, patience, and clear boundaries.";
+  } else {
+    scoreCopy = "Put safety and self-respect first. You deserve kindness every day.";
+  }
 
   document.querySelector("#card-you").textContent = yourName;
   document.querySelector("#card-partner").textContent = partnerName;
