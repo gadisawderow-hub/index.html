@@ -5,7 +5,7 @@ document.body.innerHTML = `
   <main class="app">
     <header class="intro">
       <p class="eyebrow">Gado prank ✨</p>
-      <h1>Our Next Chapter</h1>
+      <h1>TMadaala Hiriyummaa </h1>
       <p class="intro-copy">A sweet, playful way to make a note for someone special. 💌</p>
     </header>
 
